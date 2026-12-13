@@ -73,8 +73,3 @@ Through this lab, the fundamental concepts of Python programming were learned an
 
 The lab helped build a foundation for understanding Python programming and developing more complex programs in the upcoming practical sessions.
 
----
-
-**Subject:** Python Programming  
-**Lab Number:** 01  
-**Programming Language:** Python 3
